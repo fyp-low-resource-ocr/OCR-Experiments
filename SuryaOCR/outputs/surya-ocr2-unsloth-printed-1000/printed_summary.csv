@@ -1,0 +1,2 @@
+model,backend,train_examples,validation_examples,test_examples,CER,WER,exact_match_accuracy
+datalab-to/surya-ocr-2,Unsloth QLoRA,10000,1000,100,0.021541010770505385,0.06706586826347305,0.63

@@ -1,0 +1,4 @@
+﻿stage,samples,CER,WER,exact_match_accuracy
+after_character_training,100,0.12083333333333333,0.16,0.84
+after_character_then_word_training,91,0.2864693446088795,0.6730769230769231,0.12087912087912088
+final_untouched_test,100,0.3247210804462713,0.734982332155477,0.22

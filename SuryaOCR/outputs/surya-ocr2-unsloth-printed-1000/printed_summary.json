@@ -1,0 +1,12 @@
+[
+  {
+    "model":"datalab-to\/surya-ocr-2",
+    "backend":"Unsloth QLoRA",
+    "train_examples":10000,
+    "validation_examples":1000,
+    "test_examples":100,
+    "CER":0.0215410108,
+    "WER":0.0670658683,
+    "exact_match_accuracy":0.63
+  }
+]

@@ -1,0 +1,13 @@
+{
+    "stage": "Zero-shot / Original Model",
+    "ocr_engine": "Surya OCR 2",
+    "model": "datalab-to/surya-ocr-2",
+    "inference_backend": "llamacpp",
+    "llama_cpp_binary": "/usr/local/lib/ollama/llama-server",
+    "dataset_root": "/home/cse_g2/datasets/SinOCR/handwritten/test",
+    "handwritten_csv": "/home/cse_g2/datasets/SinOCR/handwritten/test/data.csv",
+    "handwritten_limit": 100,
+    "batch_size": 8,
+    "detected_device": "cuda",
+    "surya_mode": "full_page"
+}

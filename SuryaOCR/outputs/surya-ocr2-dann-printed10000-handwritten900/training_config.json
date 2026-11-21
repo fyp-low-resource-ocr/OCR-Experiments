@@ -1,0 +1,15 @@
+{
+  "base_model": "datalab-to/surya-ocr-2",
+  "initial_printed_checkpoint": "/home/cse_g2/sinocr-llama/outputs/surya-ocr2-unsloth-printed-1000/final_adapter",
+  "printed_train_examples": 9000,
+  "handwritten_train_examples": 817,
+  "balanced_interleaved_examples": 17827,
+  "printed_validation_examples": 1000,
+  "handwritten_validation_examples": 91,
+  "vision_module_name": "base_model.model.model.visual",
+  "feature_dim": 768,
+  "lambda_adv": 0.1,
+  "learning_rate": 5e-05,
+  "epochs": 2,
+  "seed": 3407
+}

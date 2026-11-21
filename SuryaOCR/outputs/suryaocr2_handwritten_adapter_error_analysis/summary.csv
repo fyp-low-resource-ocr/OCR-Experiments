@@ -1,0 +1,2 @@
+﻿model,adapter,samples,CER,WER,exact_match_accuracy
+datalab-to/surya-ocr-2,/home/cse_g2/sinocr-llama/outputs/surya-ocr2-unsloth-printed-1000/final_adapter,227,1.8775155279503106,1.2481426448736999,0.07929515418502203

@@ -1,0 +1,2 @@
+model,backend,samples,CER,WER,exact_match_accuracy
+datalab-to/surya-ocr-2,Unsloth QLoRA,227,0.3077686770910896,0.5794947994056464,0.2643171806167401

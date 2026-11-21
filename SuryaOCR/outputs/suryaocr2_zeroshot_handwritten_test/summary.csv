@@ -1,0 +1,2 @@
+﻿stage,model,ocr_engine,dataset,samples,CER,WER,exact_match_accuracy
+Zero-shot / Original Model,datalab-to/surya-ocr-2,Surya OCR 2,Handwritten - All,100,0.9923664122137404,1.1660777385159011,0.0

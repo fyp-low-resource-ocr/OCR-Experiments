@@ -1,0 +1,228 @@
+﻿file_name,image_path,ground_truth,prediction,cer,wer,exact_match
+image_736,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_736.png,නැත,",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",85.33333333333333,1.0,0
+image_551,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_551.png,දෙවැට,_____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ _____ ____,51.2,43.0,0
+image_679,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_679.png,පුරුෂ,",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",51.2,1.0,0
+image_759,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_759.png,විශේෂ,",,ඩි,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී,ටී",51.0,1.0,0
+image_362,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_362.png,නුගසෙවන,::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::,36.57142857142857,1.0,0
+image_560,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_560.png,කුඩා ඇල,::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::,36.57142857142857,1.0,0
+image_291,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_291.png,පිළියන්දල,",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",28.444444444444443,1.0,0
+image_389,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_389.png,අනුමත කරමි.,"~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~~,~~~~",23.272727272727273,1.0,0
+image_931,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_931.png,ශ්‍රී ලාංකික,",::,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",21.333333333333332,1.0,0
+image_594,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_594.png,ශ්‍රී-ලාංකික,_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _,21.25,128.0,0
+image_922,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_922.png,"මීගමුව, බෝගහ","ඉගටුව,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",21.083333333333332,1.0,0
+image_271,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_271.png,සුපුන් මධුසංඛ,"[],],,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",19.692307692307693,1.0,0
+image_815,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_815.png,පොලිස් වාර්තාව,::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::: ::::,18.214285714285715,21.5,0
+image_432,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_432.png,උප්පැන්න පිටපත,"දැප්පාහ්ආ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",18.0,1.0,0
+image_344,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_344.png,දීපානී ලක්මාලි,"දීලාතී ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",17.928571428571427,1.0,0
+image_558,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_558.png,බණ්ඩාර මහතාගේ ඉඩම,~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~~ ~~~~,14.941176470588236,14.333333333333334,0
+image_493,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_493.png,ඊ. ඒ. ආකාශ් තාරුක,"අන්තිමික විකට්ටේ සාලිය ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",14.823529411764707,1.0,0
+image_938,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_938.png,ඇන්ජලෝ සමන් මැතිව්ස්,"ඇත්,ජ,ලෙ!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",12.6,1.0,0
+image_942,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_942.png,සතිර තිරංජන ලියනපතිරණ,"දිහිල්,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",12.142857142857142,1.0,0
+image_964,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_964.png,අයි. එම්. එස්. රණසිංහ,"ඇයි,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",12.095238095238095,1.0,0
+image_777,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_777.png,උඩවැව පාර ගලෙන්බිදුණුවැව,"උඩවැව පාර,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",10.291666666666666,0.6666666666666666,0
+image_484,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_484.png,උසස් අධ්‍යාපන කටයුතු සඳහා,"ඉඳිස්,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",10.16,1.0,0
+image_353,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_353.png,සූරිය නිවස හකමන පාර තිහගොඩ,::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::,9.846153846153847,1.0,0
+image_138,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_138.png,මල්ලව ආරච්චිගේ දොන් කවිදු ඉදුසර,"මල්ලාව,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",8.096774193548388,1.0,0
+image_734,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_734.png,සිංහල,~~~~~ සිංහල ~~~~~,2.4,2.0,0
+image_842,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_842.png,ගම්පහ,ශු ప్రి ප හ,1.8,4.0,0
+image_411,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_411.png,විදුලි බිල,:චිප්‍රලි:::::::::::,1.7,1.0,0
+image_197,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_197.png,ඉෂාරා,ශ්‍රී ලාරා!,1.6,2.0,0
+image_552,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_552.png,සියනෑ,"දුටි යනා,,,",1.6,2.0,0
+image_92,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_92.png,කොහුබත්,ශිකාදහු ගිවිස්!,1.5714285714285714,2.0,0
+image_766,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_766.png,ඉංජීනේරු පීඨය,(ශ්‍රවේණේ) ත්‍රීක්‍රිකා,1.5384615384615385,1.0,0
+image_107,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_107.png,විවාහක,ත්‍රිමානස(),1.5,1.0,0
+image_145,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_145.png,කි.මී 10 ක,ක්‍රිපූර්ණ ක්‍රියා,1.5,1.0,0
+image_819,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_819.png,ග්‍රාමසේවක සහතිකය,""""" (ග්‍රාමය) (ග්‍රාමය) (ග්‍රාමය)",1.411764705882353,2.0,0
+image_753,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_753.png,විවාහ,විජ්‍යා හැක,1.4,2.0,0
+image_584,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_584.png,ජා ඇල,:::::::,1.4,1.0,0
+image_992,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_992.png,ජා ඇල,"ජන,,අළු,",1.4,1.0,0
+image_174,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_174.png,ලංකා බැංකුව,() _ _ _ _ _ _ _,1.3636363636363635,4.0,0
+image_916,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_916.png,කලන ඉන්දුවර,":කැලණ,::: ලැක්දුක්!,:",1.3636363636363635,1.0,0
+image_330,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_330.png,නැත,තමනි,1.3333333333333333,1.0,0
+image_737,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_737.png,ඔව්,::::,1.3333333333333333,1.0,0
+image_435,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_435.png,"නො 52, සිංහපුර පාර, හලාවත",ඉදිරියට දියුරන සිදුකරන ක්‍රියා ක්‍රියාවලි,1.28,1.0,0
+image_203,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_203.png,ගම්පහ,ගම්පාරිසිය,1.2,1.0,0
+image_544,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_544.png,ගම්පහ,"කාම්ස(),",1.2,1.0,0
+image_289,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_289.png,මිලදී ගැනීම,:::::::: එලදී :: ගැනීම,1.1818181818181819,1.5,0
+image_761,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_761.png,තිනිර ගේනුක වනසිංහ,"තිබිරු.....ගේ දුක ..... වනකිය??,,",1.1666666666666667,1.3333333333333333,0
+image_294,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_294.png,මධුෂාන්,: බු මා ත්,1.0,4.0,0
+image_102,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_102.png,මානසික,මා තිස්සා,1.0,2.0,0
+image_447,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_447.png,ඔව්,: වී,1.0,2.0,0
+image_612,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_612.png,ඔව්,: :,1.0,2.0,0
+image_712,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_712.png,කලුතර,කලහර් ;,1.0,2.0,0
+image_1165,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1165.png,ඇසුර සබද,: ඇසුර : සමළ :,1.0,2.0,0
+image_1008,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1008.png,රෙදි මැසීම,"**,,,**:",1.0,1.0,0
+image_119,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_119.png,පෙරේරා,"ඉහණය,",1.0,1.0,0
+image_18,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_18.png,සෞඛ්‍ය,කොළඹ,1.0,1.0,0
+image_329,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_329.png,ඔව්,මේ,1.0,1.0,0
+image_340,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_340.png,ස්ත්‍රී,:::::::,1.0,1.0,0
+image_350,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_350.png,ඉතිහාසය,බ්‍රහ්‍යාසය,1.0,1.0,0
+image_553,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_553.png,ගම්පහ,ඉන්දීන,1.0,1.0,0
+image_93,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_93.png,අමුද්‍රව්‍ය,ජලධාන,1.0,1.0,0
+image_292,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_292.png,ධනුෂ්ක සිල්වා,බැතාවික !!! සිල්වා!!,0.9230769230769231,1.5,0
+image_147,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_147.png,හොරොම්බාව,ඉහරේ මිධා ට,0.8888888888888888,3.0,0
+image_260,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_260.png,පෙබරවාරි,", යෙඹරුවා,,",0.875,2.0,0
+image_438,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_438.png,තණමල්විල,",කරනැතිවල",0.875,1.0,0
+image_220,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_220.png,ඉහළ ඉඹුල්ගොඩ,ඉ හ ෂ _ ඉ ඔ ලී ගොඩ,0.8333333333333334,4.0,0
+image_148,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_148.png,පුරුෂ,:රු :,0.8,2.0,0
+image_792,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_792.png,දේශාන් වික්‍රමසිංහ,ඉදි කාත් බිකු වඩා !!,0.7777777777777778,2.5,0
+image_873,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_873.png,"කෙසෙල්වත්ත පාර, ඉඹුල්ගොඩ","ඉතිරියල්වත්න :: හරි, :: ඉඹුල් ගොඩ::",0.75,2.0,0
+image_213,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_213.png,කොළඹ,කෝළම්,0.75,1.0,0
+image_1039,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1039.png,බොජ්ඣංග පිපිඤ්ඤා ගූඪ ඖෂධ මඬුළු එළු ආරූඪ,මොඒ සමංග බියුලද් රකුළු චාමය ටඩුබ් වබ් ආරූඩ්,0.7435897435897436,1.1428571428571428,0
+image_941,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_941.png,ශාන්ත සහන් කොඩිතුවක්කු,ඉන්දී සාන්ද්‍ර ජේඩ් ක්තු,0.7272727272727273,1.3333333333333333,0
+image_886,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_886.png,ඇදුම් මැසීම,ඇදුම් ::::::::,0.7272727272727273,0.5,0
+image_290,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_290.png,ඉන්දික තොටවත්ත,"ඉන්දික් ,, කොටඞක්!!!",0.7142857142857143,1.5,0
+image_485,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_485.png,ගොවිතැන,කොටිනගා,0.7142857142857143,1.0,0
+image_1026,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1026.png,සුරසිංහ ආරච්චිගේ නිපුන් තේජාන් ෆොන්සේකා,"පුරාධිංක ,, අරවිවිගේ ,, නිපන් ,, තේජාත් ,, ෆොන්නේ ,,:",0.6923076923076923,2.0,0
+image_211,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_211.png,සංචාරක,සු ං මාරක,0.6666666666666666,3.0,0
+image_265,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_265.png,නාට්‍ය හා රංග කලාව,"නාවස,,හා,,රැණ,,මලාව",0.6666666666666666,1.0,0
+image_398,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_398.png,2018 විස්සයි,2018 ::::: විස්සම්,0.6666666666666666,1.0,0
+image_482,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_482.png,මලිත් දිල්ශාන්,මගී! දිග් ලො!,0.6428571428571429,1.5,0
+image_360,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_360.png,ඉංජිනේරු,බ්‍රංජිතේරු,0.625,1.0,0
+image_44,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_44.png,ඔක්ස්ෆර්ඩ් ඩයින්,මධ්‍යස්ථානී චයින්,0.625,1.0,0
+image_789,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_789.png,දසිත් සමරසිංහ,ඉදිකරී සමරඩිගෙ,0.6153846153846154,1.0,0
+image_298,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_298.png,මධුෂාන් ගුණසේකර,ම දුපා ත් _ ගුණ සේ කර,0.6,3.5,0
+image_349,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_349.png,ගණිතය,ගංජනය,0.6,1.0,0
+image_55,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_55.png,උඩවලව,එඩිවලට,0.6,1.0,0
+image_84,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_84.png,ගම්පහ ප්‍රාදේශීය සභාව,"ආමිපා ,, තරේගී = සභාව",0.5714285714285714,1.3333333333333333,0
+image_222,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_222.png,දළුවත්ත,දල්වණ්න,0.5714285714285714,1.0,0
+image_72,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_72.png,විතානගේ,විමාරියේ,0.5714285714285714,1.0,0
+image_91,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_91.png,අදාල නොවේ,අද? : තොටේ,0.5555555555555556,1.5,0
+image_724,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_724.png,"කන්ද, පන්නමග, ඉහළකිඩිය ,ගාල්ල","කන්ද, හන්නමග ,, () හදා බිමිය , ()",0.5517241379310345,1.75,0
+image_163,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_163.png,ඔෂාන් හේරත්,මහාත් ශ්රීත්,0.5454545454545454,1.0,0
+image_522,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_522.png,හේතුවක් නොමැත,ගේතුවක් _ කොටි!,0.5384615384615384,1.5,0
+image_325,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_325.png,ඩබ්ලිව් . ඒ . වී පී වනසිංහ,"'බිල්ට්, ඒ, හී, පී, වනසිංහ, ,",0.5384615384615384,1.0,0
+image_534,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_534.png,චිත්‍රා මාලනී,මිඟා මාලහි,0.5384615384615384,1.0,0
+image_506,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_506.png,නුවර පාර කෝට්ටේ,"ක්‍රවර පාර, සෝට් මේ",0.5333333333333333,1.3333333333333333,0
+image_43,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_43.png,රාජපක්ෂ මුදියන්සේලාගේ ලලිත් ප්‍රියසාද් ‍රාජපක්ෂ,රාජ්‍යෙකු ඉදියන්නස්ලාග් ලබන් දියයාද් රාජ්‍යේ#,0.5319148936170213,1.0,0
+image_672,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_672.png,කේම්බ්‍රිජ් මාවත කොළඹ,"සේවි බුව් මාවත, කෙළඹ",0.5238095238095238,1.3333333333333333,0
+image_274,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_274.png,සිවිල් දෙපාර්තමේන්තුව,සිදිල් ගුවෝරකමේත්කවි,0.5238095238095238,1.0,0
+image_1056,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1056.png,ෆලූඩා තෘණ රූ ඊළඟ භක්‍ෂ ඍණ,* බූඩ් තාණ් රූ ඊළඟ භක්‍ෂ සංඛ්‍යා,0.52,0.6666666666666666,0
+image_1027,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1027.png,"නො 304 , ශ්‍රී වික්‍රම රාජ සිංහ පාර , 3 වන කුරණ , මීගමුව","** ***,,,,, ඉං බික්‍රම රාජ ඩිංචි පර,, උඩහ තුරණ මිලුවි",0.5178571428571429,0.9285714285714286,0
+image_106,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_106.png,විවාහක,විවා හසා,0.5,2.0,0
+image_1048,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1048.png,ඡටාව අඹ හඳ හඬ ඉඦූ උඩඟු ඨාන,ජංාව අම හද ඉ පම ඉඳු උඹලු ඨාහ,0.5,1.1428571428571428,0
+image_120,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_120.png,ගමගේ,ගමන්,0.5,1.0,0
+image_202,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_202.png,"නො. 2/5, විද්‍යාල පාර, නුගේගොඩ","හොඳ වැදුන් විදිහ ලඟ පාර, මුගෝගොඩ",0.5,1.0,0
+image_41,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_41.png,කඩවන,කැඩවත,0.5,1.0,0
+image_437,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_437.png,ජයවර්ධනපුර,"ඒසවරිධනපුර,,",0.5,1.0,0
+image_1043,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1043.png,ඥාතව්‍ය ඡටාව අඹ හඳ හඬ ඉඦූ උඩඟු ඨාන,"""දාතවය ජංව අම හඳ කළු ඉජු උවඳ ඨාව",0.5,0.875,0
+image_869,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_869.png,ගල්කන්දගේ නිශිකා තරණි,ගැල්සන්දරේ නිරිණ කරමිනි,0.47619047619047616,1.0,0
+image_61,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_61.png,දිනිදු හේවාගම,දිසිදු කේතාංචි,0.46153846153846156,1.0,0
+image_1086,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1086.png,ආරූඪ ඵලදායී ඥාතව්‍ය ඡටාව අඹ හඳ හඬ,ආර්ද්‍ය විජලදායි ඥාතිව්‍ය මිමාව අම හද හඬ,0.45454545454545453,0.8571428571428571,0
+image_276,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_276.png,ඉඩම සහ නිවස,ගුඩව සහ හිවස්,0.45454545454545453,0.6666666666666666,0
+image_124,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_124.png,මැහුම් හා ඉංජිනේරු පුහුණු වැඩසටහන,ඉහුම් හා ඉංජිනේරු පුත්‍රරු එකිනෙකකි,0.45454545454545453,0.6,0
+image_1193,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1193.png,ස්තූතියි විචාරක තුමා මේ දවස් වල,දුරකුතයි + එවාරක තමා + මේ දවස්වල,0.45161290322580644,1.1666666666666667,0
+image_451,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_451.png,අධ්‍යක්ෂක,අධ්‍ය ක්රීප,0.4444444444444444,2.0,0
+image_111,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_111.png,අධ්‍යාපනය,දට්ටනාපනය,0.4444444444444444,1.0,0
+image_510,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_510.png,බලය පැවරීමක් නැත,ලෙය පැටරිස් නැන,0.4375,1.0,0
+image_440,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_440.png,සුමනදාස මුදියන්සේලාගේ සපුමල් පෙරේරා,"· සුමනදාස, අදියන්තේ ටානේ, සාඅමල්, පෙතර්රා",0.42857142857142855,1.5,0
+image_232,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_232.png,"උඩුපිල,","උඹුප්ල,,",0.42857142857142855,1.0,0
+image_455,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_455.png,නොදනී .,"කොදනී,",0.42857142857142855,1.0,0
+image_499,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_499.png,"මල්වත්ත පාර , කහන්තොට කහන්තොට පාර","වල්ෂක්ක පාර, කහන්කොට පාර,",0.42424242424242425,1.0,0
+image_872,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_872.png,ශ්‍රි ලාංකික,: : : ලාංකික,0.4166666666666667,1.5,0
+image_248,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_248.png,වාහන අනතුරක්,තහන අත්තරක්,0.4166666666666667,1.0,0
+image_667,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_667.png,හතරේ ස්මිතිය,හාතරේ සම්භියි,0.4166666666666667,1.0,0
+image_957,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_957.png,නො. 23/7 මැද මාවත,"හො:23/+, මඟ මාවත",0.4117647058823529,0.75,0
+image_955,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_955.png,ආබාධිතයි (අන්ධ) (අන්ධ),ආබාධිත: ( අන්ධ ),0.4090909090909091,1.3333333333333333,0
+image_105,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_105.png,පුරුෂ,පුරුදු,0.4,1.0,0
+image_183,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_183.png,සමරවික්‍රම,සමරවිඤුම,0.4,1.0,0
+image_1246,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1246.png,රසායන විද්‍යාව ගුරුවරයින් ඔබ කියන ආයතනයන් ගැන මම,රසායන චිත්‍රපටි පැරෑබණ්ඩික් බව කියන ආයතනයත් ගැන වට,0.3958333333333333,0.625,0
+image_781,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_781.png,තිලක් ගෙස්ට් හවුස්,කිලක් : ගෙස්ට් : හවුද,0.3888888888888889,1.3333333333333333,0
+image_626,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_626.png,ශිරෝමි කුමාරි,ශිරෙන්ම් තුමාරි,0.38461538461538464,1.0,0
+image_1258,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1258.png,ඉතින් ඔය ප්‍රතිඵලත් එක්ක මගේ ඉංජිනේරු,ඉතිහිර ඔය උතිහලතිර භීතා මගේ ඉංජිනේරු,0.3783783783783784,0.5,0
+image_57,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_57.png,කටුබැද්ද,කාඅවැද්ද,0.375,1.0,0
+image_729,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_729.png,"ඇඩනිවස් පාර , පෙරියමුල්ල","ඇවිඩාව භාර , පෙරියවුල් (",0.375,1.0,0
+image_779,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_779.png,උඩවැවපාර,උඩවැවත්,0.375,1.0,0
+image_903,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_903.png,ගෘහනියකි,ගුණනිකකි,0.375,1.0,0
+image_320,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_320.png,ඩබ්ලිව් . ඒ . වී ජී ව්නසිංහ,"ඔබ්ලිව්, ඒ, වී, ජී, වනයිංහ,",0.37037037037037035,1.0,0
+image_632,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_632.png,ගෘහවිද්‍යාව,ගෘහවිජ්ජාව:,0.36363636363636365,1.0,0
+image_316,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_316.png,පොල්වත්ත ගාල්ලගේ මදාරා සේමිණී ගුණරත්න .,"තෙලිවන්න ගල්ලගේ මදාරා යෙමින් ගුරත්තන,",0.358974358974359,0.8333333333333334,0
+image_1142,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1142.png,ඒකනම් ඇත්ත ලමයි බෝනික්කෝ වගේ හදනව අපි,එකනම් ඇතික මමයි බෝතිස්කෝ ව්‍යා් තදිනව අපි,0.35135135135135137,0.8571428571428571,0
+image_688,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_688.png,දිනුශ්ක හසුරුවිතාන,දිනු ශ් කඟ හඳු රු විතාන,0.3333333333333333,3.0,0
+image_361,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_361.png,හතර,භතර,0.3333333333333333,1.0,0
+image_394,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_394.png,දොළහයි,දොළහඬ,0.3333333333333333,1.0,0
+image_676,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_676.png,මොරටුව,මොරටුදි,0.3333333333333333,1.0,0
+image_871,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_871.png,ගීගන ආරච්චිගේ ගල්කන්ද නිශිකා තරණි,ගීගන : ආරච්චිගේ ගුළුලත්ද : නිශිකා කරළි,0.3333333333333333,0.8,0
+image_1068,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1068.png,කළේ අග්‍රාමාත්‍යවරයා හා ජාත්‍යන්තර මූල්‍ය අරමුදලේ නිලධාරි,කරේ දිග්‍රාමාණයා හා ජාත්‍යන්තර ඉල්ලුමේ නිලධාරි,0.3333333333333333,0.5714285714285714,0
+image_1124,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1124.png,ගිවිසුම්වලට එළැඹ පිටරට උසස් අධ්‍යාපන කටයුතු සඳහා එතෙර ගොස්,ගිවිසුම්වලට එළඹ පිටරට උසයි! අධිකාරිය කවයුතු ඇගා එකේ ගොයි,0.3275862068965517,0.7777777777777778,0
+image_366,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_366.png,අමුවල අප්පුහාමිලාගේ සන්ද්‍යා දීපානි චාසනා ගුණතිලක,අමුවල අප්ප්‍රහාරලාගේ සර්ද්‍යා දිගනි වාසනා උරුනි ලකු,0.32653061224489793,1.0,0
+image_1244,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1244.png,හික් හික් හික් පව් අහිංසකයා ගුටි කෑවද,හිත් හිය් හිත් ටිටි අනිංචකයා ගුරැ බෑවද,0.32432432432432434,1.0,0
+image_315,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_315.png,ජනවාරි බරවරි මාර්තු,"ජනවාරි, සෛරවාරි, මෝර්තු",0.3157894736842105,1.0,0
+image_47,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_47.png,"ඔක්ස්ෆර්ඩ් ඩයින් අංක 63 , ඉහල බියන්විල","ඔක්ස්ගර්ව් : ඩයින් : අංක ර3, දිගල කියන්විල",0.3157894736842105,1.0,0
+image_526,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_526.png,මහා තොරතුර,මහා රිතාරතුර,0.3,0.5,0
+image_408,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_408.png,ක්‍රියේන් දුල්ෂස්,ක්‍රියෝන් හුරුපස්,0.29411764705882354,1.0,0
+image_1177,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1177.png,ඉරිදා දවසෙ උදේම විද්‍යා පන්තිය ඊට පස්සෙ ගණිතය පන්තිය,ඉරිදා දවසෙ උද්ම විද්‍යා පන්තිය ඊට පෝඩි කරමින්,0.28846153846153844,0.4444444444444444,0
+image_628,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_628.png,ඉතිහාසය,මුතිහාසය,0.2857142857142857,1.0,0
+image_1186,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1186.png,කාමරයට සාදරයෙන් පිලිගන්නවා මගේ කථා වල දුක සතුට,කාලරංගම සාදරයෙන් පිලිගන්නවා ඔෙන් කථා වල දීත සඳටි,0.2826086956521739,0.5,0
+image_358,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_358.png,නාට්‍ය හා රංග කලාව,නාට්‍ය භාර්යෙ කලාව,0.2777777777777778,0.5,0
+image_1051,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1051.png,ඛනිජ ඉෂ්ටාර්ථ සාකච්ඡා ආඝ්‍රාණ,බනිජ ඉන්ටාර්ට් සාකච්ඡා ආසාණ,0.27586206896551724,0.75,0
+image_1231,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1231.png,දැන් මේ කියන්න හදන්නේ වසරේදී වෙච්ච සිද්ධියක්,උපත් වේ කියන්න හැන්නේ බසරේදී වෙච්ච චිදුව්බද්,0.2727272727272727,0.7142857142857143,0
+image_1147,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1147.png,මන්නාරම පැරණි සතොස ගොඩනැගිල්ල පිහිටි ස්ථානයෙන් හමුවූ,මත්තාරම පැරණි සංඛ්‍යාල ගොඩනැගිල්ල පිහිටි ස්ථානයෙන් හදුදුදු,0.2692307692307692,0.42857142857142855,0
+image_1129,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1129.png,මටත් ඇතිවෙච්ච ප්‍රශ්ණෙ මේක තමා,මටත් ඇතිවෙඩිව පුග්ණෙ මේකි තමා,0.26666666666666666,0.6,0
+image_1121,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1121.png,සාපයට අපි බය නෑ,උදුපායට අපි බය නෑ,0.26666666666666666,0.25,0
+image_1113,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1113.png,හිහිඑහෙමද මධුරංග,ෑහි හි එහෙමද මධුරංග:,0.25,2.0,0
+image_460,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_460.png,දිනය,දිනය:,0.25,1.0,0
+image_592,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_592.png,කඩවත,කඩුවත,0.25,1.0,0
+image_755,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_755.png,පියා,බියා,0.25,1.0,0
+image_748,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_748.png,අවුරුදු 4 කි,අවුරුදු : කිරි,0.25,0.6666666666666666,0
+image_1116,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1116.png,අවුරුදු ක් විතරයි කුමාරිහාමි භූත ආත්මයේ හිටියේ අනිත්,අවුලදු ක් එකගියි කුමාරිහාමි දදන අත්මග් හිටිගේ අනිත්,0.25,0.625,0
+image_1077,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1077.png,ඉතිහාසයකට උරුමකම් කියන රටක ප්‍රෞඪ,ඉතිහාසයකට උරුමක්ව කියන ඊත ප්‍රෙද්,0.24242424242424243,0.6,0
+image_685,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_685.png,ලසිත් පත්මිල රාජකරුනාරත්න,"""සිත් ෂත්මිල රාජකරුරාාරක්ම",0.24,1.0,0
+image_536,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_536.png,චිත්‍රා මාලනී,මිත්‍රා මාලා_,0.23076923076923078,1.0,0
+image_704,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_704.png,"අරංගල , මාලබේ","අරංගල , මාලඟ _",0.23076923076923078,0.6666666666666666,0
+image_331,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_331.png,වෙත්තිගේ නවින්දු යසිත් දිසානායක,වෙන්නිගේ නවිග්ද යයිත් දියානායම,0.22580645161290322,1.0,0
+image_528,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_528.png,"කනත්ත පාර, සිද්දමුල්ල පානදුර",") කතත්ම පාර, සිද්දමුල්ල, පාහදුර",0.21428571428571427,1.0,0
+image_1059,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1059.png,එවකට ලංකාවේ පොදුවේ පාලනයට අදාළ තත්ත්වයත් සාධු ගුණයත්,එවකට ලංකාවේ පොදුවේ පාලකයට අදාළ තත්පාරයක් කාඩු ලඟයත්,0.19230769230769232,0.5,0
+image_244,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_244.png,මහජන බැංකුව,මහජන බැංගුට,0.18181818181818182,0.5,0
+image_381,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_381.png,බුද්ධ ධර්මය,ඉද්ධ ධර්මය,0.18181818181818182,0.5,0
+image_1194,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1194.png,මම හිතන්න‍ෙ මේ ලිපියෙන් මම කියන වකවානුව,"""ම හිතන්නෙ මේ මිටියෙන් මෙ කියන ටකවානුට",0.1794871794871795,0.7142857142857143,0
+image_655,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_655.png,හුසේන්‍ සෆරුල්ලා ෂේරිප්,හුසේන් සතරුම්ලා ෂෝරිප්,0.17391304347826086,1.0,0
+image_1052,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1052.png,ප්‍රකාශයේදී සංඝ බොජ්ඣංග,ප්‍රකාශයේදී සංඝ බොජ්කිටිංග,0.17391304347826086,0.3333333333333333,0
+image_1000,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1000.png,හෘද සැත්කමක්,හංද ගැත්කමක්,0.16666666666666666,1.0,0
+image_304,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_304.png,දිසානායක මුදියන්සේලාගේ බන්දුල දිසානායක,දියානායක ඉදියත්සලාගේ බන්දුල දිසානායඩ,0.15789473684210525,0.75,0
+image_614,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_614.png,විදුලි නිලධාරි II ආ,මිදුලි හිලබාරි II ආ,0.15789473684210525,0.5,0
+image_1189,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1189.png,මමත් එහෙමයි පතන්නෙ උපන්නොත් මැරෙන බව දැන දැනම,මමත් එහෙමයි ජනප්රනා උපන්නොත් මැරෙන බව දැන දානව,0.15555555555555556,0.25,0
+image_1197,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1197.png,පව් කතාව අන්තිමට ගොඩක් දුක හිතුනා,"ඊවේ කතාව අන්තිමට ගොඩක් දුක හිඳනා,",0.15151515151515152,0.3333333333333333,0
+image_950,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_950.png,ගලිගමුව මධ්‍ය මහා විද්‍යාලය,"ගලිගම්ව මධ්‍ය මහා, තිඋ්‍යාලය",0.14814814814814814,0.75,0
+image_1088,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1088.png,ඔබගේ පවුලේ අයත් පදිංචි නාවලම,ඔබගේ පවුලේ අයත් පරිදිමි නාවලම,0.14285714285714285,0.2,0
+image_1045,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1045.png,ඛනිජ ඉෂ්ටාර්ථ සාකච්ඡා ආඝ්‍රාණ,බනිජ ඉල්ලාර්ථ සාකච්ඡා ආස්‍රාණ,0.13793103448275862,0.75,0
+image_452,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_452.png,හිරුණ හංසක හරන්කහදෙනිය,හිරුණ මාංසක හරින්කහදෙනිය,0.13636363636363635,0.6666666666666666,0
+image_453,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_453.png,විධායක කළමණාකරු,විධායක_ කළමනාකරු,0.13333333333333333,1.0,0
+image_15,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_15.png,විද්‍යාව,චිද්‍යාව,0.125,1.0,0
+image_1034,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1034.png,විදුලි ඉංජිනේරු ii පංතිය,පිදුලි ඉංජිනේරු + පංතිය,0.125,0.5,0
+image_1079,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1079.png,දේශීයත්වයට පණදෙන අර්ථ ක්‍රමයක් මෙරට නැවත,දේශීයන්වයට පණදෙන අර්ථ ක්‍රමයක්ද මෙරට භාවිත,0.125,0.5,0
+image_1210,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1210.png,අලුත් අවුරුදු නැකැත් අදින් අවසන්,අලුත් අවුරුදු නැකත් අඳිුත් අවසන්,0.125,0.4,0
+image_530,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_530.png,වැලිවේරිය,වැලිවේදිය,0.1111111111111111,1.0,0
+image_1138,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1138.png,ඒ ආදර්සෙන් කමක් නෑ බොරු කයිවාරු ගහලා,ඒ ආදර්සෙත් කමස් නෑ ගොරු කයිවාරු ගහලට,0.1111111111111111,0.5714285714285714,0
+image_1207,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1207.png,සුබ දවසක් යාළුවෝ හැමෝටම එකේ අද ඔයාලාට,සුබ දවසක් යාඩ්ලෝ හැමෝටම එකේ අද ඔයාලට,0.10810810810810811,0.2857142857142857,0
+image_296,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_296.png,අතුරුගිරිය,අතුරු ගිරිය,0.1,2.0,0
+image_542,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_542.png,ඩී. ඒ. උදාරි නිසංසලා,ඩී. ඒ. උදුරි නීසංසලා,0.1,0.5,0
+image_885,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_885.png,නදී පෙරේරා,තදී පෙරේරා,0.1,0.5,0
+image_1245,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1245.png,ඉබ්බන්ගෙන් උනත් පිහාටු ගන්න විදියක් තියෙනවා,ඉබ්බන්ගෙන් උනත් සීහාටු ගන්න විදියත් කියෙනවා,0.09302325581395349,0.5,0
+image_165,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_165.png,ජංගම දූරකථනය,ජංගම දුරකථනය,0.08333333333333333,0.5,0
+image_525,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_525.png,මාසයක් ඇතුළත,මාසයක්: ඇතුළත,0.08333333333333333,0.5,0
+image_889,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_889.png,ඇල්බට් වීදිය,:ඇල්බට් වීදිය,0.08333333333333333,0.5,0
+image_1179,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1179.png,ඉරිදා දවසෙ උදේම විද්‍යා පන්තිය ඊට පස්සෙ ගණිතය පන්තිය,ඉරිදා දමසෙ උදේම විද්‍යා පත්තිය ඊට පස්සෙ ගණිත පත්තිය,0.07692307692307693,0.4444444444444444,0
+image_1062,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1062.png,උසස් වීම මට නම් ලොකු ආඩම්බරයකි.,"උසස් වීම මට හම් ලොකු ආඩම්බරයකි,",0.06451612903225806,0.3333333333333333,0
+image_1136,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1136.png,මන්ත්‍රී වැටුප වැඩි කරන ලෙස ඉල්ලූ,"මන්ත්‍රී වැටුප වැඩි කරන ලෙස ඉල්ලූ ,",0.06060606060606061,0.16666666666666666,0
+image_1074,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1074.png,අතිසාර්ථකව සැප්තැම්බර් මස ඇරඹුණු අතර රටේ,අතිසාර්ථකව සැප්තැම්බර් මස ඇරගුණු අතර රමේ,0.05,0.3333333333333333,0
+image_1252,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1252.png,හැම දෙයක්ම නුලටම බැලීම වරදක් එතකොට මිනිස්සුන්ට තරහා,හැම දෙයක්ම නුලටම බැලීම වරදක් එතරකාට මිනිස්සුන්ට තරහා,0.0392156862745098,0.125,0
+image_846,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_846.png,පරිගණක හා ඉංජිනේරු තාක්ෂණය,පරිගණක හා ඉංජිනේරු නාක්ෂණය,0.038461538461538464,0.25,0
+image_110,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_110.png,රැකියා,රැකියා,0.0,0.0,1
+image_149,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_149.png,නාරම්මලා,නාරම්මලා,0.0,0.0,1
+image_212,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_212.png,කඩවත මධ්‍ය මහා විද්‍යාලය,කඩවත මධ්‍ය මහා විද්‍යාලය,0.0,0.0,1
+image_245,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_245.png,කොළඹ,කොළඹ,0.0,0.0,1
+image_275,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_275.png,අංක,අංක,0.0,0.0,1
+image_299,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_299.png,ශ්‍රී ලාංකික,ශ්‍රී ලාංකික,0.0,0.0,1
+image_307,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_307.png,ඉංජිනේරු,ඉංජිනේරු,0.0,0.0,1
+image_370,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_370.png,සිංහල,සිංහල,0.0,0.0,1
+image_383,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_383.png,විද්‍යාව,විද්‍යාව,0.0,0.0,1
+image_464,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_464.png,වෙළද,වෙළද,0.0,0.0,1
+image_531,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_531.png,වැලිවේරිය,වැලිවේරිය,0.0,0.0,1
+image_587,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_587.png,පළමු වසර,පළමු වසර,0.0,0.0,1
+image_596,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_596.png,වසරක් නැත,වසරක් නැත,0.0,0.0,1
+image_648,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_648.png,අත්තනගල්ල,අත්තනගල්ල,0.0,0.0,1
+image_69,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_69.png,ඔව්,ඔව්,0.0,0.0,1
+image_742,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_742.png,ඔව්,ඔව්,0.0,0.0,1
+image_797,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_797.png,නැවුම්,නැවුම්,0.0,0.0,1
+image_1223,/home/cse_g2/datasets/SinOCR/handwritten/test/images/image_1223.png,ඒ අනුව දෙසැම්බර් වැනි දා,ඒ අනුව දෙසැම්බර් වැනි දා,0.0,0.0,1
