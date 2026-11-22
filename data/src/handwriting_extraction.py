@@ -36,6 +36,7 @@ import json
 import re
 import shutil
 import sys
+import hashlib
 from pathlib import Path
 from typing import Any
 
@@ -372,11 +373,62 @@ def extract_from_json(
                 )
 
     return records, extracted_count, skipped_count
+def file_hash(path: Path) -> str:
+    """Return SHA256 fingerprint of a file."""
+    digest = hashlib.sha256()
 
+    with path.open("rb") as file:
+        for chunk in iter(lambda: file.read(1024 * 1024), b""):
+            digest.update(chunk)
+
+    return digest.hexdigest()
+
+
+def document_fingerprint(json_path: Path, pdf_path: Path) -> str:
+    """Fingerprint both the annotation JSON and its source PDF."""
+    combined = f"{file_hash(json_path)}:{file_hash(pdf_path)}"
+    return hashlib.sha256(combined.encode("utf-8")).hexdigest()
+
+
+def load_manifest(manifest_path: Path) -> list[dict[str, Any]]:
+    """Load previously extracted records."""
+    records = []
+
+    if not manifest_path.exists():
+        return records
+
+    with manifest_path.open("r", encoding="utf-8") as file:
+        for line in file:
+            if line.strip():
+                records.append(json.loads(line))
+
+    return records
+
+
+def output_files_exist(records: list[dict[str, Any]]) -> bool:
+    """Check whether all files belonging to a document still exist."""
+    for record in records:
+        image_path = PROJECT_ROOT / record["image"]
+        gt_path = PROJECT_ROOT / record["ground_truth"]
+
+        if not image_path.is_file() or not gt_path.is_file():
+            return False
+
+    return True
+
+
+def remove_document_outputs(records: list[dict[str, Any]]) -> None:
+    """Remove old crops belonging to a document being reprocessed."""
+    for record in records:
+        for key in ("image", "ground_truth"):
+            path = PROJECT_ROOT / record[key]
+
+            if path.is_file():
+                path.unlink()
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Extract handwritten text crops and ground truth from PDF annotations."
+        description="Incrementally extract handwritten text from annotated PDFs."
     )
     parser.add_argument("--docs-dir", type=Path, default=DEFAULT_DOCS_DIR)
     parser.add_argument("--json-dir", type=Path, default=DEFAULT_JSON_DIR)
@@ -385,61 +437,155 @@ def main() -> int:
     parser.add_argument(
         "--clean-output",
         action="store_true",
-        help="Delete existing contents of the output images and GT folders before extraction.",
+        help="Delete existing generated outputs and rebuild everything.",
     )
     args = parser.parse_args()
 
     for required_dir, label in (
         (args.docs_dir, "PDF documents directory"),
-        (args.json_dir, "annotation JSON directory"),
+        (args.json_dir, "Annotation JSON directory"),
     ):
         if not required_dir.is_dir():
             log(f"ERROR: {label} does not exist: {required_dir}")
             return 1
 
     json_files = sorted(args.json_dir.glob("*.json"))
+
     if not json_files:
-        log(f"ERROR: no .json files found in {args.json_dir}")
+        log(f"ERROR: no JSON files found in {args.json_dir}")
         return 1
 
     args.images_dir.mkdir(parents=True, exist_ok=True)
     args.gt_dir.mkdir(parents=True, exist_ok=True)
+
     prepare_output_dirs(args.images_dir, args.gt_dir, args.clean_output)
+
+    manifest_path = args.gt_dir / "manifest.jsonl"
+    state_path = args.gt_dir / ".extraction_state.json"
+
+    old_records = load_manifest(manifest_path)
+
+    # Group previous manifest records by their source annotation JSON.
+    records_by_json: dict[str, list[dict[str, Any]]] = {}
+
+    for record in old_records:
+        source_json = record.get("annotation_json")
+        if source_json:
+            records_by_json.setdefault(source_json, []).append(record)
+
+    # Load previous processing state.
+    if state_path.exists():
+        state = json.loads(state_path.read_text(encoding="utf-8"))
+    else:
+        state = {"documents": {}}
+
+    state.setdefault("documents", {})
+
+    current_json_names = {path.name for path in json_files}
+
+    # Remove outputs belonging to annotation JSONs that no longer exist.
+    for old_json_name in list(records_by_json):
+        if old_json_name not in current_json_names:
+            log(f"Removing outputs for deleted document: {old_json_name}")
+            remove_document_outputs(records_by_json[old_json_name])
+            records_by_json.pop(old_json_name)
 
     all_records: list[dict[str, Any]] = []
     total_extracted = 0
     total_skipped = 0
+    processed_documents = 0
+    unchanged_documents = 0
     failed_documents = 0
 
     for json_path in json_files:
         try:
+            with json_path.open("r", encoding="utf-8") as file:
+                document_data = json.load(file)
+
+            metadata = document_data.get("metadata", {})
+
+            if not isinstance(metadata, dict):
+                raise ValueError("Invalid metadata object.")
+
+            pdf_path = resolve_pdf(metadata, json_path, args.docs_dir)
+
+            fingerprint = document_fingerprint(json_path, pdf_path)
+            previous_records = records_by_json.get(json_path.name, [])
+
+            previous_state = state["documents"].get(json_path.name, {})
+
+            # Bootstrap existing outputs from the old manifest.
+            # This avoids extracting existing documents again on migration.
+            if (
+                not previous_state
+                and previous_records
+                and output_files_exist(previous_records)
+            ):
+                previous_state = {"fingerprint": fingerprint}
+                state["documents"][json_path.name] = previous_state
+                log(f"Registering existing document: {json_path.name}")
+
+            # Skip documents whose inputs and outputs are unchanged.
+            if (
+                previous_state.get("fingerprint") == fingerprint
+                and (
+                    not previous_records
+                    or output_files_exist(previous_records)
+                )
+            ):
+                log(f"SKIPPED (unchanged): {json_path.name}")
+                all_records.extend(previous_records)
+                unchanged_documents += 1
+                continue
+
+            log(f"\nProcessing new/modified document: {json_path.name}")
+
+            # Remove only this document's old crops before re-extracting it.
+            remove_document_outputs(previous_records)
+
             records, extracted, skipped = extract_from_json(
                 json_path=json_path,
                 docs_dir=args.docs_dir,
                 images_dir=args.images_dir,
                 gt_dir=args.gt_dir,
             )
+
             all_records.extend(records)
             total_extracted += extracted
             total_skipped += skipped
+            processed_documents += 1
+
+            state["documents"][json_path.name] = {
+                "fingerprint": fingerprint
+            }
+
             log(f"  Extracted: {extracted}; skipped: {skipped}")
+
         except Exception as error:
             failed_documents += 1
             log(f"ERROR processing {json_path.name}: {error}")
 
-    manifest_path = args.gt_dir / "manifest.jsonl"
+    # Rebuild the complete manifest, including unchanged documents.
     with manifest_path.open("w", encoding="utf-8") as manifest:
         for record in all_records:
             manifest.write(json.dumps(record, ensure_ascii=False) + "\n")
 
-    log("\n========== Extraction summary ==========")
-    log(f"Annotation JSON files: {len(json_files)}")
-    log(f"Successfully extracted crops: {total_extracted}")
+    # Save processing fingerprints for the next run.
+    state_path.write_text(
+        json.dumps(state, indent=2),
+        encoding="utf-8",
+    )
+
+    log("\n========== Incremental extraction summary ==========")
+    log(f"Total annotation JSON files: {len(json_files)}")
+    log(f"New/modified documents processed: {processed_documents}")
+    log(f"Unchanged documents skipped: {unchanged_documents}")
+    log(f"New crops extracted: {total_extracted}")
     log(f"Skipped annotations: {total_skipped}")
-    log(f"Failed JSON documents: {failed_documents}")
-    log(f"Images directory: {args.images_dir}")
-    log(f"Ground-truth directory: {args.gt_dir}")
+    log(f"Failed documents: {failed_documents}")
+    log(f"Total manifest records: {len(all_records)}")
     log(f"Manifest: {manifest_path}")
+    log(f"Processing state: {state_path}")
 
     return 1 if failed_documents else 0
 

@@ -1,0 +1,7 @@
+# Local DVC configuration
+.dvc/config
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/

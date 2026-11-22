@@ -6,5 +6,7 @@ stages:
       - data/administrative_documents/docs
       - data/administrative_documents/gt
     outs:
-      - data/handwritten_text/images
-      - data/handwritten_text/gt
+      - data/handwritten_text/gt:
+          persist: true
+      - data/handwritten_text/images:
+          persist: true

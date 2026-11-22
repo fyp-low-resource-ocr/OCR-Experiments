@@ -15,14 +15,14 @@ stages:
       nfiles: 3
     - path: data/src/handwriting_extraction.py
       hash: md5
-      md5: ba4794d833b1df29c5737dd9b8a0ce5f
-      size: 16064
+      md5: d781489f47a795b8742580d6030c6f7f
+      size: 21029
     outs:
     - path: data/handwritten_text/gt
       hash: md5
-      md5: 03715ce081b456be56664eb04f177857.dir
-      size: 56450
-      nfiles: 61
+      md5: d6c35cb92c077ad0b70035785d62606f.dir
+      size: 56890
+      nfiles: 62
     - path: data/handwritten_text/images
       hash: md5
       md5: 0bdc45239285d5c907bab80de33850ad.dir
