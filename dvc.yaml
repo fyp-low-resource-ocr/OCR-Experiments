@@ -1,0 +1,10 @@
+stages:
+  extract_handwriting:
+    cmd: python data/src/handwriting_extraction.py
+    deps:
+      - data/src/handwriting_extraction.py
+      - data/administrative_documents/docs
+      - data/administrative_documents/gt
+    outs:
+      - data/handwritten_text/images
+      - data/handwritten_text/gt
