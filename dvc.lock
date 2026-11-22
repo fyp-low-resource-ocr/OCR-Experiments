@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  extract_handwriting:
+    cmd: python data/src/handwriting_extraction.py
+    deps:
+    - path: data/administrative_documents/docs
+      hash: md5
+      md5: 1d968b416b09a760b3d3451dcd4acced.dir
+      size: 830998
+      nfiles: 1
+    - path: data/administrative_documents/gt
+      hash: md5
+      md5: c4dae28ef899a9ec806e0f00c4133022.dir
+      size: 51888
+      nfiles: 1
+    - path: data/src/handwriting_extraction.py
+      hash: md5
+      md5: e74ea8e85a0fe98e2a19585178c087f2
+      size: 16072
+    outs:
+    - path: data/handwritten_text/gt
+      hash: md5
+      md5: 635077cdadf1e4622667b1ccffedf661.dir
+      size: 17966
+      nfiles: 22
+    - path: data/handwritten_text/images
+      hash: md5
+      md5: 761985948b855738dbf6d7099e8b28db.dir
+      size: 702094
+      nfiles: 21
