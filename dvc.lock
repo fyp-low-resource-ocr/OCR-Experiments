@@ -5,14 +5,14 @@ stages:
     deps:
     - path: data/administrative_documents/docs
       hash: md5
-      md5: b7eb1e5e329f78fb917675a45ae4919e.dir
-      size: 2728714
-      nfiles: 3
+      md5: 95596d86991a94775f8ab1780fc5ea71.dir
+      size: 97330007
+      nfiles: 63
     - path: data/administrative_documents/gt
       hash: md5
-      md5: 29eaec5bdfc697233aa697e876b9a141.dir
-      size: 157301
-      nfiles: 3
+      md5: 82ab85b0608ac70e687969bea5683667.dir
+      size: 3152533
+      nfiles: 85
     - path: data/src/handwriting_extraction.py
       hash: md5
       md5: d781489f47a795b8742580d6030c6f7f
@@ -20,11 +20,11 @@ stages:
     outs:
     - path: data/handwritten_text/gt
       hash: md5
-      md5: d6c35cb92c077ad0b70035785d62606f.dir
-      size: 56890
-      nfiles: 62
+      md5: afda379c7bbf6c787e15328a56ec4d17.dir
+      size: 1438912
+      nfiles: 2135
     - path: data/handwritten_text/images
       hash: md5
-      md5: 0bdc45239285d5c907bab80de33850ad.dir
-      size: 2539710
-      nfiles: 60
+      md5: 493d21346e4f8fd684446dd05894455a.dir
+      size: 69512180
+      nfiles: 2133
